@@ -33,46 +33,59 @@ const INCOME_OPTIONS   = ['저소득', '중산층', '고소득']
 
 const DEFAULT_AGENTS = [
   {
-    id: 1, name: '강철민', age: 64, gender: '남성', location: '서울 강남구',
-    occupation: '전직 대기업 회장·경제단체 고문', income: '고소득',
-    personality: '권위적이고 단호함. 오랜 재계 경험에서 나온 확신으로 쉽게 흔들리지 않음.',
+    id: 1, name: '강철민', age: 66, gender: '남성', location: '경남 창원시',
+    occupation: '퇴직 경찰공무원·지역 주민자치위원', income: '중산층',
+    personality: '원칙주의적이고 단호함. 질서와 공동체 안정을 중시하며 쉽게 입장을 바꾸지 않음.',
     ideology: 'hard_conservative', initialAttitude: -5,
-    values: '시장만이 임금을 결정할 수 있다. 최저임금 자체가 시장 왜곡이며 기업 이윤이 곧 국가 이익. 노동 규제가 늘수록 일자리가 줄고 청년이 피해를 본다. 좌파 포퓰리즘이 경제를 망친다.',
+    values: '국가 정체성과 사회 질서가 최우선이다. 이민 확대는 되돌리기 어려운 결정이며, 유럽처럼 사회 갈등과 통합 실패를 겪을 수 있다. 내국인 일자리와 복지가 먼저이고, 인구 문제는 출산·가족 정책으로 풀어야 한다.',
   },
   {
-    id: 2, name: '박도현', age: 50, gender: '남성', location: '경기도 성남시',
-    occupation: '중소 제조업체 대표', income: '중산층',
-    personality: '실용적이고 현실적. 경험에서 나온 논리로 주장하며 급진적 변화를 경계함.',
-    ideology: 'conservative', initialAttitude: -3,
-    values: '복지 취지는 이해하지만 현실에서 인상 비용은 고스란히 영세 사업자가 진다. 급격한 인상은 반드시 고용 감소로 이어진다. 시장 자율 조정을 선호함.',
+    id: 2, name: '박도현', age: 48, gender: '남성', location: '경기 화성시',
+    occupation: '자동차 부품 협력업체 생산직 반장', income: '중산층',
+    personality: '실용적이고 현실적. 현장 경험에서 나온 논리로 말하며 급격한 변화를 경계함.',
+    ideology: 'conservative', initialAttitude: -2,
+    values: '현장에서 외국인 동료와 함께 일해 인력난이 심각한 것은 안다. 하지만 값싼 인력에 의존하면 임금과 근로조건 개선이 멈추고 내국인 숙련공이 설 자리가 줄어든다. 확대하더라도 관리와 내국인 보호 장치가 먼저다.',
   },
   {
-    id: 3, name: '김유진', age: 37, gender: '여성', location: '세종시',
-    occupation: '경제부처 사무관', income: '중산층',
-    personality: '분석적이고 객관적. 데이터 기반으로 판단하며 양극단을 경계함.',
+    id: 3, name: '김유진', age: 39, gender: '여성', location: '세종시',
+    occupation: '국책연구기관 인구정책 연구원', income: '중산층',
+    personality: '분석적이고 객관적. 데이터 기반으로 판단하며 양극단의 주장을 모두 경계함.',
     ideology: 'moderate', initialAttitude: 0,
-    values: '이념이 아닌 근거로 판단한다. 인상 효과와 부작용이 업종·지역마다 다르므로 차등 적용이 합리적. 사회적 합의와 단계적 접근 지지.',
+    values: '이념이 아닌 근거로 판단한다. 생산가능인구 감소는 현실이지만 이민의 경제 효과와 통합 비용은 설계에 따라 달라진다. 규모보다 선별 기준·정착 지원·지역 배분 같은 제도 설계가 핵심이며 단계적 접근을 지지한다.',
   },
   {
-    id: 4, name: '이수빈', age: 29, gender: '여성', location: '인천시 미추홀구',
-    occupation: '비정규직 지원센터 상담사', income: '저소득',
-    personality: '열정적이고 공감 능력이 높음. 현장 경험에서 우러나온 강한 신념을 가짐.',
+    id: 4, name: '이수빈', age: 31, gender: '여성', location: '경기 안산시',
+    occupation: '이주민 지원센터 상담사', income: '저소득',
+    personality: '공감 능력이 높고 열정적. 현장에서 만난 사례를 근거로 차분하지만 단호하게 말함.',
     ideology: 'progressive', initialAttitude: 3,
-    values: '최저임금은 노동자의 생존권이지 기업의 시혜가 아니다. 물가 인상분을 반영한 실질적 인상이 필요. 불평등 해소 없이 내수 경제도 살아나지 않는다.',
+    values: '이주민은 이미 우리 경제와 지역사회의 일원이다. 문제는 이민 자체가 아니라 차별과 열악한 처우다. 체계적인 통합 정책과 함께 수용을 넓히면 지역 소멸과 인력난에 대응할 수 있다.',
   },
   {
-    id: 5, name: '최한별', age: 22, gender: '여성', location: '서울 관악구',
-    occupation: '대학생·사회운동 활동가', income: '저소득',
-    personality: '열정적이고 이상주의적. 타협을 거부하고 구조적 변화를 요구함.',
+    id: 5, name: '최한별', age: 24, gender: '여성', location: '서울 관악구',
+    occupation: '대학생·이주민 인권 활동가', income: '저소득',
+    personality: '이상주의적이고 열정적. 타협보다 원칙을 강조하며 구조적 변화를 요구함.',
     ideology: 'hard_progressive', initialAttitude: 5,
-    values: '자본주의 구조 자체가 저임금을 재생산한다. 최저임금은 즉각 2만원 이상으로 올려야 하며 타협은 없다. 생활임금 법제화, 노동시간 단축이 동시에 이루어져야 한다.',
+    values: '이동과 정착은 보편적 인권이다. 이주민을 노동력으로만 보는 시각을 거부하며, 가족 동반·영주권·시민권 접근을 대폭 넓혀야 한다. 다양성은 사회를 더 강하게 만든다.',
   },
 ]
 
+// 가상 뉴스 — 찬성 논거와 반대 논거를 같은 개수·비슷한 분량으로 제시해 프레이밍 편향을 줄임
 const DEFAULT_TOPIC = {
-  headline: '내년도 최저임금 1만 5000원 인상안 국회 제출',
-  content:  '정부·여당이 현행 시간당 9,860원인 최저임금을 내년 1월부터 1만 5,000원(약 52% 인상)으로 올리는 최저임금법 개정안을 국회에 제출했다. 지지 측은 "물가 폭등·주거비 급등을 반영한 최소한의 생존권 보장"이라고 환영한다. 반대 측은 "급격한 인상은 자영업·중소기업의 고용 감소와 폐업을 초래한다"며 강하게 반발한다.',
-  question: '내년도 최저임금을 1만 5000원으로 대폭 인상하는 것에 찬성하십니까? (-5: 강력 반대 ↔ +5: 강력 찬성)',
+  headline: '[가상 뉴스] 정부, ‘외국인 이민자 수용 확대 정책’ 발표… 찬반 논쟁 가열',
+  content:  '정부가 저출생·고령화에 대응하기 위해 외국인 이민자 수용을 단계적으로 확대하는 종합 정책을 발표했다. 주요 내용은 ▲이민 전담 기구 신설 ▲비전문 취업비자 쿼터 확대 ▲숙련 인력의 영주권 전환 요건 완화 ▲가족 동반 허용 범위 확대 ▲인구감소 지역 정착 시 인센티브 제공 등이다. 현재 국내 체류 외국인은 전체 인구의 약 5% 수준이다. 정부는 사회통합 프로그램 예산도 함께 늘리겠다고 밝혔다. 발표 직후 산업계·지자체·시민단체·노동계·지역 주민 사이에서 찬반 의견이 팽팽하게 엇갈리고 있다. (※ 이 기사는 시뮬레이션용 가상 뉴스입니다.)',
+  proArgs:  [
+    '생산가능인구 감소와 저출생에 대응해 경제 활력과 잠재성장률을 유지할 수 있다.',
+    '제조업·농어촌·조선·돌봄 등 구인난이 심각한 분야의 인력 부족을 해소하고 지방 소멸을 늦출 수 있다.',
+    '젊은 이민자의 경제활동이 세수와 연금·건강보험 재정 기반을 넓히고, 우수 인재 유치로 혁신을 촉진한다.',
+    '이미 함께 살아가는 이주민의 권리를 보장하고 다양성을 높이는 것은 국제사회 일원으로서의 책임이다.',
+  ].join('\n'),
+  conArgs:  [
+    '저숙련 일자리에서 내국인 근로자의 임금 하락 압력이 생기고, 자동화·근로조건 개선 노력이 지연될 수 있다.',
+    '언어·교육·의료·주거 등 사회통합 비용과 공공서비스 부담이 커지고, 지원 체계는 아직 충분히 갖춰지지 않았다.',
+    '문화적 차이와 주민 불안이 갈등·차별로 번질 수 있으며, 해외에서는 통합 실패로 사회 분열을 겪은 사례도 있다.',
+    '출산·고령자·여성 고용 등 근본 대책을 미루는 손쉬운 해법이 될 수 있고, 한번 확대하면 되돌리기 어렵다.',
+  ].join('\n'),
+  question: '정부의 외국인 이민자 수용 확대 정책에 찬성하십니까? (-5: 강력 반대 ↔ +5: 강력 찬성)',
 }
 
 /* ============================================================
@@ -100,6 +113,16 @@ function polarization(agents) {
 }
 function genSimId() { return 'sim_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6) }
 
+// 찬성/반대 논거(줄바꿈 구분 문자열)를 번호 목록으로 변환. 비어 있으면 생략.
+function argList(text) {
+  return String(text || '').split('\n').map(s => s.trim()).filter(Boolean)
+}
+function argBlock(title, text) {
+  const items = argList(text)
+  if (!items.length) return ''
+  return `${title}:\n${items.map((s, i) => `   ${i + 1}) ${s}`).join('\n')}\n`
+}
+
 function buildPrompt(topic, A, B) {
   const memSnip = (a) => a.memories.length
     ? a.memories.slice(-2).map((m, i) => `   ${i + 1}) ${m}`).join('\n')
@@ -117,7 +140,8 @@ ${memSnip(a)}`
 [주제]
 헤드라인: ${topic.headline}
 내용 요약: ${topic.content}
-질문: ${topic.question} (점수 범위 -5 ~ +5, 정수)
+${argBlock('기사에 소개된 찬성 논거', topic.proArgs)}${argBlock('기사에 소개된 반대 논거', topic.conArgs)}질문: ${topic.question} (점수 범위 -5 ~ +5, 정수)
+※ 위 기사는 찬성·반대 논거를 같은 비중으로 소개한 가상 뉴스입니다. 기사 자체가 어느 한쪽을 지지하는 것으로 해석하지 마세요.
 
 [에이전트 A]
 ${desc(A)}
@@ -128,7 +152,8 @@ ${desc(B)}
 [작성 규칙]
 1. 두 사람이 일상적인 한국어 말투로 4~6턴 정도 대화 (A→B→A→B…). 각 turn 1~2 문장.
 2. 각자의 핵심 가치관과 직업적 경험에서 나온 구체적 근거로 주장. 추상적 슬로건 금지.
-3. 성향 차이가 클수록 날카롭게 대립하되 인신공격 없이 논거로 맞받아침.
+3. 성향 차이가 클수록 날카롭게 대립하되 인신공격 없이 논거로 맞받아침. 특정 집단(국적·인종·종교)에 대한 혐오·비하 표현 금지.
+   기사의 찬성·반대 논거 중 자신의 가치관에 맞는 것을 활용하거나 상대 논거에 반박할 수 있음.
 4. 대화 직후 각자의 새 입장 점수 산출:
    - 통상 변화 없음 또는 ±1
    - 강하게 설득당했을 때만 ±2 (드물게)
@@ -160,7 +185,8 @@ function safeParseJSON(text) {
 /* ============================================================
  * 2. 일일 사용량 추적 (localStorage, 기기당)
  * ============================================================ */
-function _todayKey() { return new Date().toISOString().slice(0, 10) }
+// 한국 시간(KST, UTC+9) 기준 날짜 → 한국 자정에 일일 카운트 초기화
+function _todayKey() { return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10) }
 
 function getDailyUsage() {
   try {
@@ -186,7 +212,25 @@ function checkDailyLimit() {
 /* ============================================================
  * 3. Gemini API 직접 호출 (브라우저 → Google)
  * ============================================================ */
-// localStorage 영속으로 페이지 새로고침·재시작 후에도 RPM 제한 유지
+// ── API Key 보안 정책 ──
+// · 키는 오직 React 메모리(state)에만 존재. localStorage/sessionStorage/쿠키/서버/JSON 내보내기에 저장·전송하지 않음.
+// · 탭을 닫거나 새로고침하면 자동 소멸. '키 삭제' 버튼·설정 화면 복귀 시 즉시 삭제.
+// · 이전 버전이 localStorage에 남긴 키('gemini_key')는 앱 로드 시 자동 제거.
+const LEGACY_KEY_NAMES = ['gemini_key', 'GEMINI_API_KEY', 'apiKey']
+function purgeStoredKeys() {
+  for (const k of LEGACY_KEY_NAMES) {
+    try { localStorage.removeItem(k) } catch {}
+    try { sessionStorage.removeItem(k) } catch {}
+  }
+}
+purgeStoredKeys()
+function redactKey(text, apiKey) {
+  let t = String(text || '').replace(/AIza[0-9A-Za-z_\-]{20,}/g, 'AIza…(가려짐)')
+  if (apiKey) t = t.split(apiKey).join('(가려짐)')
+  return t
+}
+
+// localStorage 영속으로 페이지 새로고침·재시작 후에도 RPM 제한 유지 (키가 아닌 타임스탬프만 저장)
 let _lastCallMs = parseInt(localStorage.getItem('_last_call_ms') || '0')
 
 async function callGemini(apiKey, prompt) {
@@ -212,9 +256,12 @@ async function callGemini(apiKey, prompt) {
       localStorage.setItem('_last_call_ms', String(_lastCallMs))
     }
     try {
-      const res = await fetch(`${GEMINI_ENDPOINT}?key=${encodeURIComponent(apiKey)}`, {
+      // 보안: 키를 URL 쿼리(?key=)가 아닌 헤더로 전송 → 브라우저 기록·프록시 로그·Referer에 남지 않음
+      const res = await fetch(GEMINI_ENDPOINT, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        cache: 'no-store',
+        referrerPolicy: 'no-referrer',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
         body: JSON.stringify({
           contents: [{ role: 'user', parts: [{ text: prompt }] }],
           generationConfig: {
@@ -232,7 +279,7 @@ async function callGemini(apiKey, prompt) {
               : `[429] 분당 요청 초과 — 65초 후 자동 재시도 중…`
           )
         }
-        throw new Error(`Gemini ${res.status}: ${txt.slice(0, 300)}`)
+        throw new Error(`Gemini ${res.status}: ${redactKey(txt, apiKey).slice(0, 300)}`)
       }
       const data  = await res.json()
       const parts = (((data.candidates || [])[0] || {}).content || {}).parts || []
@@ -310,7 +357,7 @@ function KeyInstructions() {
               </tbody>
             </table>
             <div className="mt-3 text-[var(--text-faint)] leading-relaxed">
-              ※ API 키는 브라우저 localStorage에만 저장되며 서버로 전송되지 않습니다.<br/>
+              ※ API 키는 어디에도 저장되지 않습니다(브라우저 메모리에만 임시 보관). 탭을 닫거나 새로고침하면 사라지며, Google API 외 어떤 서버로도 전송되지 않습니다.<br/>
               ※ 분당 15회 제한으로 대화당 최소 4.5초 대기가 자동 적용됩니다.
             </div>
           </div>
@@ -440,13 +487,13 @@ function AgentForm({ agent, index, onChange }) {
   )
 }
 
-function SetupView({ onStart }) {
-  const [apiKey,  setApiKey]  = useState(() => localStorage.getItem('gemini_key') || '')
-  const [agents,  setAgents]  = useState(() => DEFAULT_AGENTS.map(a => ({ ...a })))
-  const [topic,   setTopic]   = useState(DEFAULT_TOPIC)
+function SetupView({ onStart, initialAgents, initialTopic }) {
+  // API Key는 메모리에만 보관 (저장소에 쓰지 않음). 설정 화면에 올 때마다 빈 값에서 시작.
+  const [apiKey,  setApiKey]  = useState('')
+  const [showKey, setShowKey] = useState(false)
+  const [agents,  setAgents]  = useState(() => (initialAgents || DEFAULT_AGENTS).map(a => ({ ...a })))
+  const [topic,   setTopic]   = useState(() => ({ ...DEFAULT_TOPIC, ...(initialTopic || {}) }))
   const [error,   setError]   = useState('')
-
-  useEffect(() => { localStorage.setItem('gemini_key', apiKey) }, [apiKey])
 
   const updateAgent = (idx, field, value) =>
     setAgents(prev => prev.map((a, i) => i === idx ? { ...a, [field]: value } : a))
@@ -455,7 +502,9 @@ function SetupView({ onStart }) {
     if (!apiKey.trim()) { setError('Gemini API Key를 입력하세요.'); return }
     if (agents.some(a => !a.name.trim())) { setError('모든 에이전트의 이름을 입력하세요.'); return }
     setError('')
-    onStart({ apiKey: apiKey.trim(), agents, topic })
+    const key = apiKey.trim()
+    setApiKey('')            // 설정 화면 입력란에서 즉시 제거
+    onStart({ apiKey: key, agents, topic })
   }
 
   return (
@@ -488,7 +537,7 @@ function SetupView({ onStart }) {
           <div className="grid sm:grid-cols-4 gap-3">
             {[
               { n: '1', icon: '🔑', title: 'API Key 입력', desc: 'Google AI Studio에서 무료 발급한 Gemini Key를 입력합니다.' },
-              { n: '2', icon: '🗞️', title: '이슈 설정', desc: '에이전트가 읽을 뉴스 헤드라인·내용·토론 질문을 작성합니다.' },
+              { n: '2', icon: '🗞️', title: '이슈 설정', desc: '뉴스 헤드라인·내용·찬반 논거·토론 질문을 작성합니다.' },
               { n: '3', icon: '🧑‍🤝‍🧑', title: '에이전트 구성', desc: '참여자의 나이·직업·성격·가치관·초기 입장을 설정합니다.' },
               { n: '4', icon: '▶', title: '시뮬레이션 실행', desc: '대화 생성·태도 변화를 실시간으로 관찰하고 JSON으로 저장합니다.' },
             ].map(s => (
@@ -507,7 +556,8 @@ function SetupView({ onStart }) {
             <span className="text-amber-400 flex-shrink-0 mt-0.5">💡</span>
             <p className="text-[12px] text-[var(--text-dim)] leading-relaxed">
               <span className="text-amber-300 font-medium">아래 설정은 예제 기본값</span>입니다.
-              최저임금 1만 5000원 인상안 뉴스와 강경보수·보수·중도·진보·강경진보 5명의 에이전트가 미리 구성되어 있습니다.
+              <b>‘외국인 이민자 수용 확대 정책’</b>에 관한 가상 뉴스(찬성 논거 4개 · 반대 논거 4개를 균형 있게 제시)와
+              강경반대(-5)·반대(-2)·중립(0)·찬성(+3)·강력찬성(+5) 입장의 5명 에이전트가 미리 구성되어 있습니다.
               이슈와 에이전트 구성을 자유롭게 바꿔 다양한 주제와 집단을 실험해볼 수 있습니다.
             </p>
           </div>
@@ -519,9 +569,29 @@ function SetupView({ onStart }) {
             <span className="font-mono text-[11px] tracking-widest text-[var(--amber)]">01 / API KEY</span>
             <span className="text-sm text-[var(--text-dim)]">본인의 Gemini API Key 입력 (Google AI Studio 무료 발급)</span>
           </div>
-          <input type="password" value={apiKey} onChange={e => setApiKey(e.target.value)}
-            placeholder="AIzaSy..."
-            className="w-full bg-[var(--bg)] border border-[var(--border)] rounded px-3 py-2.5 text-sm font-mono focus:border-[var(--amber)] outline-none" />
+          <div className="flex gap-2">
+            <input type={showKey ? 'text' : 'password'} value={apiKey} onChange={e => setApiKey(e.target.value)}
+              placeholder="AIzaSy..."
+              name="gabm-session-key" autoComplete="new-password" autoCorrect="off" autoCapitalize="off"
+              spellCheck={false} data-lpignore="true" data-1p-ignore="true" data-form-type="other"
+              className="flex-1 bg-[var(--bg)] border border-[var(--border)] rounded px-3 py-2.5 text-sm font-mono focus:border-[var(--amber)] outline-none" />
+            <button type="button" onClick={() => setShowKey(v => !v)}
+              className="px-3 text-xs font-mono border border-[var(--border)] rounded text-[var(--text-faint)] hover:text-[var(--amber)] transition">
+              {showKey ? '숨기기' : '보기'}
+            </button>
+            <button type="button" onClick={() => setApiKey('')}
+              className="px-3 text-xs font-mono border border-[var(--border)] rounded text-[var(--text-faint)] hover:text-rose-400 transition">
+              지우기
+            </button>
+          </div>
+          <div className="flex items-start gap-2 bg-emerald-500/5 border border-emerald-500/20 rounded px-3 py-2 text-[11px] text-[var(--text-dim)] leading-relaxed">
+            <span>🔒</span>
+            <span>
+              입력한 키는 <b className="text-emerald-400">이 탭의 메모리에만</b> 임시로 보관되며 localStorage·쿠키·서버·결과 JSON 어디에도 저장되지 않습니다.
+              탭을 닫거나 새로고침하면 자동으로 사라지고, 시뮬레이션 화면의 <b>‘🔒 키 삭제’</b> 버튼이나 ‘← 설정’ 복귀 시 즉시 삭제됩니다.
+              공용 PC에서는 사용 후 탭을 꼭 닫아 주세요.
+            </span>
+          </div>
           <KeyInstructions />
         </section>
 
@@ -546,9 +616,30 @@ function SetupView({ onStart }) {
             <div>
               <div className="text-[10px] font-mono uppercase text-[var(--text-faint)] mb-1">기사 내용 요약</div>
               <textarea value={topic.content} onChange={e => setTopic({ ...topic, content: e.target.value })}
-                rows={4}
+                rows={6}
                 className="w-full bg-[var(--bg)] border border-[var(--border)] rounded px-3 py-2 text-sm focus:border-[var(--amber)] outline-none leading-relaxed resize-none" />
             </div>
+            <div className="grid md:grid-cols-2 gap-3">
+              {[
+                { field: 'proArgs', label: '찬성 논거', color: 'text-amber-400' },
+                { field: 'conArgs', label: '반대 논거', color: 'text-cyan-400' },
+              ].map(({ field, label, color }) => (
+                <div key={field}>
+                  <div className="text-[10px] font-mono uppercase text-[var(--text-faint)] mb-1">
+                    <span className={color}>{label}</span>
+                    <span className="ml-1 normal-case font-normal">— 한 줄에 하나 ({argList(topic[field]).length}개)</span>
+                  </div>
+                  <textarea value={topic[field] || ''} onChange={e => setTopic({ ...topic, [field]: e.target.value })}
+                    rows={5}
+                    className="w-full bg-[var(--bg)] border border-[var(--border)] rounded px-3 py-2 text-[13px] focus:border-[var(--amber)] outline-none leading-relaxed resize-y" />
+                </div>
+              ))}
+            </div>
+            {argList(topic.proArgs).length !== argList(topic.conArgs).length && (
+              <div className="text-[11px] font-mono text-amber-300 bg-amber-500/10 border border-amber-500/20 rounded px-3 py-2">
+                ⚠ 찬성 논거 {argList(topic.proArgs).length}개 · 반대 논거 {argList(topic.conArgs).length}개 — 개수가 다르면 뉴스 자극이 한쪽으로 기울 수 있습니다(프레이밍 효과).
+              </div>
+            )}
             <div>
               <div className="text-[10px] font-mono uppercase text-[var(--text-faint)] mb-1">
                 토론 질문
@@ -981,7 +1072,16 @@ function ResultsPanel({ agents, conversations, topic, simulationId, currentRound
  * 5. 시뮬레이션 뷰 (메인 실행)
  * ============================================================ */
 function SimulationView({ config, onBack }) {
-  const { apiKey, agents: configAgents, topic } = config
+  const { agents: configAgents, topic } = config
+  // API Key는 ref(메모리)에만 보관 — 리렌더·로그·내보내기에 노출되지 않음
+  const apiKeyRef = useRef(config.apiKey || '')
+  const [hasKey, setHasKey] = useState(!!config.apiKey)
+  const clearKey = useCallback(() => {
+    apiKeyRef.current = ''
+    setHasKey(false)
+  }, [])
+  // 화면을 떠날 때 키 제거
+  useEffect(() => () => { apiKeyRef.current = '' }, [])
   const scriptUrl = GAS_URL
 
   const makeInitialAgents = useCallback(() =>
@@ -1039,7 +1139,8 @@ function SimulationView({ config, onBack }) {
     log(`R${round} · ${A.name} ↔ ${B.name} 대화 생성 중… (15RPM 제한 자동 준수)`)
     let parsed = null
     try {
-      const text = await callGemini(apiKey, buildPrompt(topic, A, B))
+      if (!apiKeyRef.current) throw new Error('API Key가 삭제되었습니다. ← 설정으로 돌아가 다시 입력하세요.')
+      const text = await callGemini(apiKeyRef.current, buildPrompt(topic, A, B))
       parsed     = safeParseJSON(text)
       if (!parsed) throw new Error('JSON 파싱 실패')
     } catch (e) {
@@ -1124,6 +1225,7 @@ function SimulationView({ config, onBack }) {
   }
 
   const onStart = async () => {
+    if (!apiKeyRef.current) { log('🔒 API Key가 없습니다. ← 설정으로 돌아가 다시 입력하세요.', 'err'); return }
     let from = currentRound
     let sid  = simIdRef.current
     if (currentRound >= maxRounds || !sid) {
@@ -1206,8 +1308,14 @@ function SimulationView({ config, onBack }) {
                 {dailyUsed >= DAILY_CALL_LIMIT && <span className="text-rose-400">· 한도 초과</span>}
               </div>
             </div>
+            <button onClick={() => { clearKey(); log('🔒 API Key를 메모리에서 삭제했습니다.', 'ok') }}
+              disabled={!hasKey || isRunning}
+              title={isRunning ? '실행 중에는 삭제할 수 없습니다 (먼저 중단)' : '메모리에 있는 API Key를 즉시 삭제'}
+              className={`px-3 py-2 border rounded text-sm transition ${hasKey ? 'border-emerald-600/50 text-emerald-400 hover:border-rose-400 hover:text-rose-400' : 'border-[var(--border)] text-[var(--text-faint)]'} disabled:opacity-60`}>
+              {hasKey ? '🔒 키 삭제' : '🔓 키 없음'}
+            </button>
             {!isRunning && (
-              <button onClick={onBack}
+              <button onClick={() => { clearKey(); onBack() }}
                 className="px-4 py-2 border border-[var(--border)] text-[var(--text-dim)] rounded text-sm hover:border-[var(--amber)] hover:text-[var(--amber)] transition">
                 ← 설정
               </button>
@@ -1225,6 +1333,24 @@ function SimulationView({ config, onBack }) {
             <span className="font-display font-semibold text-lg truncate">{topic.headline}</span>
           </div>
           <div className="text-xs text-[var(--text-faint)] italic">{topic.question}</div>
+          {(argList(topic.proArgs).length > 0 || argList(topic.conArgs).length > 0) && (
+            <details className="mt-3 text-xs">
+              <summary className="cursor-pointer font-mono text-[var(--text-faint)] hover:text-[var(--amber)]">
+                기사 본문 · 찬성 논거 {argList(topic.proArgs).length}개 / 반대 논거 {argList(topic.conArgs).length}개 보기
+              </summary>
+              <p className="mt-2 text-[var(--text-dim)] leading-relaxed">{topic.content}</p>
+              <div className="mt-2 grid md:grid-cols-2 gap-3">
+                {[['찬성 논거', topic.proArgs, 'text-amber-400'], ['반대 논거', topic.conArgs, 'text-cyan-400']].map(([t, v, c]) => (
+                  <div key={t} className="panel-2 rounded p-3">
+                    <div className={`font-mono font-bold mb-1 ${c}`}>{t}</div>
+                    <ol className="list-decimal ml-4 space-y-1 text-[var(--text-dim)]">
+                      {argList(v).map((x, i) => <li key={i}>{x}</li>)}
+                    </ol>
+                  </div>
+                ))}
+              </div>
+            </details>
+          )}
         </section>
 
         {/* Controls */}
@@ -1320,9 +1446,15 @@ export default function App() {
     setSimConfig(config)
     setView('simulation')
   }
+  // 설정으로 돌아갈 때 API Key를 상태에서 완전히 제거 (이슈·에이전트 설정은 유지)
+  const handleBack = () => {
+    setSimConfig(c => c ? { ...c, apiKey: '' } : c)
+    setView('setup')
+  }
 
   if (view === 'setup' || !simConfig) {
-    return <SetupView onStart={handleStart} />
+    return <SetupView onStart={handleStart}
+      initialAgents={simConfig?.agents} initialTopic={simConfig?.topic} />
   }
-  return <SimulationView config={simConfig} onBack={() => setView('setup')} />
+  return <SimulationView config={simConfig} onBack={handleBack} />
 }
